@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <property name="lec_3_task.connection.driver_class">
+            oracle.jdbc.OracleDriver
+        </property>
+
+        <property name="lec_3_task.connection.url">
+            jdbc:oracle:thin:@//localhost:1521/orclpdb
+        </property>
+
+        <property name="lec_3_task.connection.username">
+            system
+        </property>
+
+        <property name="lec_3_task.connection.password">
+            1234
+        </property>
+
+       <property  name="current_session_context_class" >
+       thread
+       </property>
+
+        <property name="lec_3_task.show_sql">
+            true
+        </property>
+
+        <property name="lec_3_task.hbm2ddl.auto">
+            create
+        </property>
+
+    </session-factory>
+
+</hibernate-configuration>
